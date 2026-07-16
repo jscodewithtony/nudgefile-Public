@@ -1,0 +1,23 @@
+{
+  "launchOnStartup": false,
+  "minimizeToTray": false,
+  "theme": "dark",
+  "requireApproval": true,
+  "autoApproveTrusted": false,
+  "sequentialProcessing": false,
+  "enableAiSuggestions": true,
+  "suggestThreeNames": true,
+  "analyzeImagesOnly": false,
+  "skipCleanFilenames": true,
+  "ignoreHiddenFiles": true,
+  "ignoreDuplicateEvents": true,
+  "enableUndo": true,
+  "autoClearHistory": false,
+  "historyRetention": "30days",
+  "desktopNotifications": false,
+  "successNotifications": false,
+  "failureNotifications": false,
+  "localOnlyProcessing": false,
+  "allowCloudAi": true,
+  "debugLogs": false
+}

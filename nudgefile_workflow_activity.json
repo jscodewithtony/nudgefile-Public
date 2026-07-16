@@ -1,0 +1,30 @@
+[
+  {
+    "id": "re-1780306067068-mtuqm",
+    "timestamp": "2026-06-01T09:27:47.068Z",
+    "ruleName": "Sort",
+    "fileName": "pexel.jpg",
+    "originalFileName": "pexel.jpg",
+    "fileType": "jpg",
+    "sourcePath": "G:\\Test 3",
+    "targetPath": "{date}_text.$1",
+    "action": "Rename File",
+    "status": "pending",
+    "fileSignature": "r-b05aqrzs9:G:\\Test 3\\pexel.jpg:1779436326179.8948:2329301",
+    "batchId": "re-batch-1780306067068"
+  },
+  {
+    "id": "re-1780306067068-td91c",
+    "timestamp": "2026-06-01T09:27:47.068Z",
+    "ruleName": "Sort",
+    "fileName": "pexel-leticiacurveloph-33870711.jpg",
+    "originalFileName": "pexel-leticiacurveloph-33870711.jpg",
+    "fileType": "jpg",
+    "sourcePath": "G:\\Test 3",
+    "targetPath": "{date}_text.$1",
+    "action": "Rename File",
+    "status": "pending",
+    "fileSignature": "r-b05aqrzs9:G:\\Test 3\\pexel-leticiacurveloph-33870711.jpg:1779611553737.7112:42752",
+    "batchId": "re-batch-1780306067068"
+  }
+]

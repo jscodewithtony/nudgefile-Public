@@ -1,0 +1,110 @@
+[
+  {
+    "id": "r-1",
+    "name": "Project Assets",
+    "targetFolder": "All",
+    "matchPattern": "Draft_v.*\\.(png|jpg)",
+    "replacePattern": "{date}_Project_X_UI.$1",
+    "matchType": "regex",
+    "isActive": false,
+    "author": "system"
+  },
+  {
+    "id": "r-2",
+    "name": "Date Auto-Sort",
+    "targetFolder": "All",
+    "matchPattern": "IMG_.*\\.(heic|jpg|jpeg)",
+    "replacePattern": "{date}_Photos.$1",
+    "matchType": "smart",
+    "isActive": false,
+    "author": "system"
+  },
+  {
+    "id": "r-3",
+    "name": "Standard Code Clean",
+    "targetFolder": "All",
+    "matchPattern": ".*__finished.*\\.js",
+    "replacePattern": "{name}.min.js",
+    "matchType": "wildcard",
+    "isActive": false,
+    "author": "user"
+  },
+  {
+    "id": "r-y526msigl",
+    "name": "Sort Downloaded Images",
+    "targetFolder": "C:\\Users\\Admin\\Downloads",
+    "matchPattern": "*IMG*.jpg",
+    "replacePattern": "{name}.$1",
+    "matchType": "wildcard",
+    "isActive": false,
+    "author": "user",
+    "isSimpleRule": true,
+    "simpleFields": {
+      "fileType": "All Files",
+      "nameContains": "IMG",
+      "extension": ".jpg",
+      "isScreenshot": false,
+      "isDownloaded": false,
+      "isLarge": false,
+      "isDuplicate": false,
+      "sourceFolder": "C:\\Users\\Admin\\Downloads",
+      "action": "Move",
+      "destinationFolder": "G:\\Test 2",
+      "requireApproval": false,
+      "autoApply": true,
+      "ignoreDuplicates": false
+    }
+  },
+  {
+    "id": "r-cm9p1meur",
+    "name": "Sort Downloaded Images1",
+    "targetFolder": "G:\\Test 3",
+    "matchPattern": "*pexel*",
+    "replacePattern": "{name}.$1",
+    "matchType": "wildcard",
+    "isActive": false,
+    "author": "user",
+    "isSimpleRule": true,
+    "simpleFields": {
+      "fileType": "All Files",
+      "nameContains": "pexel",
+      "extension": "",
+      "isScreenshot": false,
+      "isDownloaded": false,
+      "isLarge": false,
+      "isDuplicate": false,
+      "sourceFolder": "G:\\Test 3",
+      "action": "Copy",
+      "destinationFolder": "G:\\Test 2",
+      "requireApproval": false,
+      "autoApply": true,
+      "ignoreDuplicates": false
+    }
+  },
+  {
+    "id": "r-b05aqrzs9",
+    "name": "Sort",
+    "targetFolder": "G:\\Test 3",
+    "matchPattern": "*Pexel*.jpg",
+    "replacePattern": "{date}_text.$1",
+    "matchType": "wildcard",
+    "isActive": true,
+    "author": "user",
+    "isSimpleRule": true,
+    "simpleFields": {
+      "fileType": "Images",
+      "nameContains": "Pexel",
+      "extension": "jpg",
+      "isScreenshot": false,
+      "isDownloaded": false,
+      "isLarge": false,
+      "isDuplicate": false,
+      "sourceFolder": "G:\\Test 3",
+      "action": "Rename",
+      "destinationFolder": "",
+      "requireApproval": true,
+      "autoApply": false,
+      "ignoreDuplicates": false
+    }
+  }
+]

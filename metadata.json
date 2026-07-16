@@ -1,0 +1,6 @@
+{
+  "name": "Nudgefile",
+  "description": "An elegant, powerful file renaming and folder orchestration utility powered by AI-driven suggestions and custom regular expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

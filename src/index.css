@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Geist:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+:root {
+  /* Nudgefile Base Palette */
+  --bg-primary: #f4f5f0;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #e5e8dc;
+  
+  --text-primary: #141711;
+  --text-secondary: #485040;
+  
+  --border-subtle: #ccd2c2;
+  --border-focus: #8ba07d;
+  
+  --accent-primary: #3f6623;
+  --accent-hover: #2b4b14;
+  --accent-glow: rgba(63, 102, 35, 0.08);
+
+  /* Restored Visual Hierarchy mapping using color-mix for subtle steps */
+  --color-surface: var(--bg-secondary);
+  --color-surface-dim: var(--bg-primary);
+  --color-surface-bright: var(--bg-secondary);
+  --color-surface-container-lowest: var(--bg-secondary);
+  --color-surface-container-low: color-mix(in srgb, var(--bg-secondary) 50%, var(--bg-primary));
+  --color-surface-container: var(--bg-primary);
+  --color-surface-container-high: var(--bg-tertiary);
+  --color-surface-container-highest: color-mix(in srgb, var(--bg-tertiary) 70%, var(--border-subtle));
+  
+  --color-on-surface: var(--text-primary);
+  --color-on-surface-variant: var(--text-secondary);
+  --color-inverse-surface: var(--text-primary);
+  --color-inverse-on-surface: var(--bg-secondary);
+  
+  --color-outline: var(--border-subtle);
+  --color-outline-variant: color-mix(in srgb, var(--border-subtle) 40%, transparent);
+  --color-surface-tint: var(--accent-primary);
+
+  --color-primary: var(--accent-primary);
+  --color-primary-light: var(--bg-tertiary);
+  --color-on-primary: var(--bg-secondary);
+  --color-primary-container: var(--accent-glow);
+  --color-on-primary-container: var(--accent-hover);
+
+  --color-secondary: var(--text-secondary);
+  --color-on-secondary: var(--bg-secondary);
+  --color-secondary-container: var(--bg-tertiary);
+  --color-on-secondary-container: var(--text-primary);
+
+  --color-tertiary: #5c3576;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #f3e9fa;
+  --color-on-tertiary-container: #331548;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #410002;
+
+  --color-background: var(--bg-primary);
+  --color-on-background: var(--text-primary);
+}
+
+.dark {
+  /* Nudgefile Base Palette */
+  --bg-primary: #0d0f0b;
+  --bg-secondary: #121410;
+  --bg-tertiary: #1e201c;
+  
+  --text-primary: #e3e3dc;
+  --text-secondary: #c4c8ba;
+  
+  --border-subtle: #44483d;
+  --border-focus: #3b4b37;
+  
+  --accent-primary: #b0d18e;
+  --accent-hover: #c5e99f;
+  --accent-glow: rgba(197, 233, 159, 0.4);
+
+  /* Restored Visual Hierarchy mapping using color-mix for subtle steps */
+  --color-surface: var(--bg-secondary);
+  --color-surface-dim: var(--bg-primary);
+  --color-surface-bright: var(--bg-tertiary);
+  --color-surface-container-lowest: var(--bg-primary);
+  --color-surface-container-low: color-mix(in srgb, var(--bg-secondary) 50%, var(--bg-tertiary));
+  --color-surface-container: var(--bg-tertiary);
+  --color-surface-container-high: color-mix(in srgb, var(--bg-tertiary) 50%, var(--border-subtle));
+  --color-surface-container-highest: var(--border-subtle);
+  
+  --color-on-surface: var(--text-primary);
+  --color-on-surface-variant: var(--text-secondary);
+  --color-inverse-surface: var(--text-primary);
+  --color-inverse-on-surface: var(--bg-secondary);
+  
+  --color-outline: var(--border-subtle);
+  --color-outline-variant: color-mix(in srgb, var(--border-subtle) 40%, transparent);
+  --color-surface-tint: var(--accent-primary);
+
+  --color-primary: var(--accent-primary);
+  --color-primary-light: var(--bg-tertiary);
+  --color-on-primary: var(--bg-primary);
+  --color-primary-container: var(--accent-glow);
+  --color-on-primary-container: var(--accent-hover);
+
+  --color-secondary: var(--text-secondary);
+  --color-on-secondary: var(--bg-secondary);
+  --color-secondary-container: var(--bg-tertiary);
+  --color-on-secondary-container: var(--text-primary);
+
+  --color-tertiary: #fff8f9;
+  --color-on-tertiary: #452542;
+  --color-tertiary-container: #ffcff5;
+  --color-on-tertiary-container: #7b5575;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+
+  --color-background: var(--bg-primary);
+  --color-on-background: var(--text-primary);
+}
+
+@theme {
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-mono: "Geist", monospace;
+
+  /* Force Amber/Emerald utility colors to map to the Nudgefile accent palette to remove clashing bright colors */
+  --color-amber-400: var(--accent-primary);
+  --color-amber-500: var(--accent-primary);
+  --color-amber-600: var(--accent-hover);
+  --color-amber-700: var(--accent-hover);
+  --color-emerald-400: var(--accent-primary);
+  --color-emerald-500: var(--accent-primary);
+  --color-emerald-600: var(--accent-hover);
+  --color-emerald-700: var(--accent-hover);
+
+  /* Bind tokens to variables dynamically updated by system theme */
+  --color-surface: var(--color-surface);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-surface-bright: var(--color-surface-bright);
+  --color-surface-container-lowest: var(--color-surface-container-lowest);
+  --color-surface-container-low: var(--color-surface-container-low);
+  --color-surface-container: var(--color-surface-container);
+  --color-surface-container-high: var(--color-surface-container-high);
+  --color-surface-container-highest: var(--color-surface-container-highest);
+  --color-on-surface: var(--color-on-surface);
+  --color-on-surface-variant: var(--color-on-surface-variant);
+  --color-inverse-surface: var(--color-inverse-surface);
+  --color-inverse-on-surface: var(--color-inverse-on-surface);
+  --color-outline: var(--color-outline);
+  --color-outline-variant: var(--color-outline-variant);
+  --color-surface-tint: var(--color-surface-tint);
+
+  --color-primary: var(--color-primary);
+  --color-primary-light: var(--color-primary-light);
+  --color-on-primary: var(--color-on-primary);
+  --color-primary-container: var(--color-primary-container);
+  --color-on-primary-container: var(--color-on-primary-container);
+
+  --color-secondary: var(--color-secondary);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-secondary-container: var(--color-secondary-container);
+  --color-on-secondary-container: var(--color-on-secondary-container);
+
+  --color-tertiary: var(--color-tertiary);
+  --color-on-tertiary: var(--color-on-tertiary);
+  --color-tertiary-container: var(--color-tertiary-container);
+  --color-on-tertiary-container: var(--color-on-tertiary-container);
+
+  --color-error: var(--color-error);
+  --color-on-error: var(--color-on-error);
+  --color-error-container: var(--color-error-container);
+  --color-on-error-container: var(--color-on-error-container);
+
+  --color-background: var(--color-background);
+  --color-on-background: var(--color-on-background);
+
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  --animate-fade-in: fade-in 0.25s ease-out;
+  --animate-slide-in: slide-in 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-in {
+    from { transform: translateY(8px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+}
+
+/* Base custom definitions */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  line-height: 1;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 120, 0.15);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 120, 0.3);
+}
+
+.glass-panel {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Snappy and optimized transitions during theme switch */
+.theme-toggling,
+.theme-toggling * {
+  transition: background-color 100ms cubic-bezier(0.4, 0, 0.2, 1),
+              color 100ms cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 100ms cubic-bezier(0.4, 0, 0.2, 1) !important;
+  animation: none !important;
+}
+
+/* Light theme accessibility contrast overrides */
+html:not(.dark) {
+  /* Boost opacity of muted on-surface-variant text styles */
+  & .text-on-surface-variant\/40 { color: color-mix(in srgb, var(--color-on-surface-variant) 70%, transparent) !important; }
+  & .text-on-surface-variant\/45 { color: color-mix(in srgb, var(--color-on-surface-variant) 72%, transparent) !important; }
+  & .text-on-surface-variant\/50 { color: color-mix(in srgb, var(--color-on-surface-variant) 75%, transparent) !important; }
+  & .text-on-surface-variant\/60 { color: color-mix(in srgb, var(--color-on-surface-variant) 80%, transparent) !important; }
+  & .text-on-surface-variant\/65 { color: color-mix(in srgb, var(--color-on-surface-variant) 82%, transparent) !important; }
+  & .text-on-surface-variant\/70 { color: color-mix(in srgb, var(--color-on-surface-variant) 85%, transparent) !important; }
+  & .text-on-surface-variant\/75 { color: color-mix(in srgb, var(--color-on-surface-variant) 88%, transparent) !important; }
+  & .text-on-surface-variant\/80 { color: color-mix(in srgb, var(--color-on-surface-variant) 92%, transparent) !important; }
+  & .text-on-surface-variant\/85 { color: color-mix(in srgb, var(--color-on-surface-variant) 95%, transparent) !important; }
+
+  /* Boost borders to make structure visible */
+  & .border-outline-variant\/10 { border-color: color-mix(in srgb, var(--color-outline-variant) 45%, transparent) !important; }
+  & .border-outline-variant\/15 { border-color: color-mix(in srgb, var(--color-outline-variant) 50%, transparent) !important; }
+  & .border-outline-variant\/20 { border-color: color-mix(in srgb, var(--color-outline-variant) 55%, transparent) !important; }
+  & .border-outline-variant\/25 { border-color: color-mix(in srgb, var(--color-outline-variant) 60%, transparent) !important; }
+  & .border-outline-variant\/30 { border-color: color-mix(in srgb, var(--color-outline-variant) 65%, transparent) !important; }
+  & .border-outline-variant\/35 { border-color: color-mix(in srgb, var(--color-outline-variant) 70%, transparent) !important; }
+  & .border-outline-variant\/40 { border-color: color-mix(in srgb, var(--color-outline-variant) 75%, transparent) !important; }
+  & .border-outline-variant\/45 { border-color: color-mix(in srgb, var(--color-outline-variant) 80%, transparent) !important; }
+
+  /* Boost opacity of primary colors when used with opacity modifiers */
+  & .text-primary\/60 { color: color-mix(in srgb, var(--color-primary) 80%, transparent) !important; }
+  & .text-primary\/70 { color: color-mix(in srgb, var(--color-primary) 85%, transparent) !important; }
+  & .text-primary\/80 { color: color-mix(in srgb, var(--color-primary) 90%, transparent) !important; }
+
+  /* Boost emerald-500 text contrast */
+  & .text-emerald-500 { color: #047857 !important; } /* emerald-700 */
+  & .text-emerald-400 { color: #059669 !important; } /* emerald-600 */
+
+  /* Boost amber-500 text contrast */
+  & .text-amber-500 { color: #b45309 !important; } /* amber-700 */
+  & .text-amber-400 { color: #d97706 !important; } /* amber-600 */
+}
+
+@keyframes blob-1-move {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(40px, -60px) scale(1.08); }
+  66% { transform: translate(-30px, 30px) scale(0.92); }
+}
+@keyframes blob-2-move {
+  0%, 100% { transform: translate(0px, 0px) scale(1.05); }
+  50% { transform: translate(-60px, 50px) scale(0.93); }
+}
+@keyframes blob-3-move {
+  0%, 100% { transform: translate(0px, 0px) scale(0.92); }
+  40% { transform: translate(50px, 40px) scale(1.08); }
+  70% { transform: translate(-40px, -30px) scale(1.0); }
+}
+@keyframes blob-4-move {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(40px, -40px) scale(1.06); }
+}
+
+/* Custom Scrollbar utility class */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}

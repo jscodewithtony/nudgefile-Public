@@ -1,0 +1,32 @@
+[
+  {
+    "id": "r-1",
+    "name": "Project Assets",
+    "targetFolder": "All",
+    "matchPattern": "Draft_v.*\\.(png|jpg)",
+    "replacePattern": "{date}_Project_X_UI.$1",
+    "matchType": "regex",
+    "isActive": false,
+    "author": "system"
+  },
+  {
+    "id": "r-2",
+    "name": "Date Auto-Sort",
+    "targetFolder": "All",
+    "matchPattern": "IMG_.*\\.(heic|jpg|jpeg)",
+    "replacePattern": "{date}_Photos.$1",
+    "matchType": "smart",
+    "isActive": false,
+    "author": "system"
+  },
+  {
+    "id": "r-3",
+    "name": "Standard Code Clean",
+    "targetFolder": "All",
+    "matchPattern": ".*__finished.*\\.js",
+    "replacePattern": "{name}.min.js",
+    "matchType": "wildcard",
+    "isActive": false,
+    "author": "user"
+  }
+]

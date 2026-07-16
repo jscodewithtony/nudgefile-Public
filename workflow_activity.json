@@ -1,0 +1,44 @@
+[
+  {
+    "id": "re-1779707320374-dgtro",
+    "timestamp": "2026-05-25T11:08:40.374Z",
+    "ruleName": "Sort",
+    "fileName": "pexel-leticiacurveloph-33870711.jpg",
+    "originalFileName": "pexel-leticiacurveloph-33870711.jpg",
+    "fileType": "jpg",
+    "sourcePath": "G:\\Test 3",
+    "targetPath": "{date}_text.$1",
+    "action": "Rename File",
+    "status": "pending",
+    "fileSignature": "r-b05aqrzs9:G:\\Test 3\\pexel-leticiacurveloph-33870711.jpg:1779611553737.7112:42752",
+    "batchId": "re-batch-1779707320374"
+  },
+  {
+    "id": "re-1779707320372-cbmje",
+    "timestamp": "2026-05-25T11:08:40.372Z",
+    "ruleName": "Sort",
+    "fileName": "pexel-furkanfdemir-6932360.jpg",
+    "originalFileName": "pexel-furkanfdemir-6932360.jpg",
+    "fileType": "jpg",
+    "sourcePath": "G:\\Test 3",
+    "targetPath": "{date}_text.$1",
+    "action": "Rename File",
+    "status": "pending",
+    "fileSignature": "r-b05aqrzs9:G:\\Test 3\\pexel-furkanfdemir-6932360.jpg:1779613504345.285:65571",
+    "batchId": "re-batch-1779707320372"
+  },
+  {
+    "id": "re-1779698140004-orqyn",
+    "timestamp": "2026-05-25T08:35:40.004Z",
+    "ruleName": "Sort",
+    "fileName": "pexel.jpg",
+    "originalFileName": "pexel.jpg",
+    "fileType": "jpg",
+    "sourcePath": "G:\\Test 3",
+    "targetPath": "{date}_text.$1",
+    "action": "Rename File",
+    "status": "pending",
+    "fileSignature": "G:\\Test 3\\pexel.jpg-1779436326179.8948-2329301",
+    "batchId": "re-batch-1779698140004"
+  }
+]
