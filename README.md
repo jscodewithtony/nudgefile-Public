@@ -4,9 +4,9 @@
   <p><strong>AI-powered intelligent file organization for Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/jscodewithtony/Renamer-main/actions"><img src="https://img.shields.io/github/actions/workflow/status/jscodewithtony/Renamer-main/release.yml?style=flat-square" alt="Build Status"></a>
-    <a href="https://github.com/jscodewithtony/Renamer-main/releases"><img src="https://img.shields.io/github/v/release/jscodewithtony/Renamer-main?style=flat-square" alt="Release"></a>
-    <a href="https://github.com/jscodewithtony/Renamer-main/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License"></a>
+    <a href="https://github.com/jscodewithtony/nudgefile-Public/actions"><img src="https://img.shields.io/github/actions/workflow/status/jscodewithtony/nudgefile-Public/release.yml?style=flat-square" alt="Build Status"></a>
+    <a href="https://github.com/jscodewithtony/nudgefile-Public/releases"><img src="https://img.shields.io/github/v/release/jscodewithtony/nudgefile-Public?style=flat-square" alt="Release"></a>
+    <a href="https://github.com/jscodewithtony/nudgefile-Public/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-proprietary-red.svg?style=flat-square" alt="License"></a>
     <a href="https://ollama.com/"><img src="https://img.shields.io/badge/AI-Ollama-black?style=flat-square&logo=ollama" alt="Local AI"></a>
   </p>
 </div>
@@ -63,8 +63,8 @@ Nudgefile is built with a modern, high-performance web stack tailored for the de
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/jscodewithtony/Renamer-main.git
-   cd Renamer-main
+   git clone https://github.com/jscodewithtony/nudgefile-Public.git
+   cd nudgefile-Public
    ```
 
 2. **Install dependencies**
@@ -116,7 +116,7 @@ VITE_RAZORPAY_KEY_ID=your_test_key_here
 ## 📁 Project Structure
 
 ```text
-Renamer-main/
+nudgefile-Public/
 ├── .github/
 │   └── workflows/          # CI/CD pipelines and release automation
 ├── electron/
