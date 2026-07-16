@@ -154,7 +154,7 @@ Nudgefile follows a standard `git-flow` methodology to ensure stable releases.
 
 ## 📦 Updates
 
-Nudgefile updates are managed directly through the **Microsoft Store**. 
+Nudgefile updates are managed directly through the **[Microsoft Store](https://apps.microsoft.com/detail/9N3HMKTWZZGJ?hl=en-us&gl=IN&ocid=pdpshare)**. 
 
 When updates are published, Windows automatically downloads and installs them in the background, ensuring you are always running the latest version with the latest features and security improvements.
 
