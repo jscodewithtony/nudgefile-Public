@@ -32,11 +32,13 @@ Nudgefile is a modern, privacy-first desktop application designed to streamline 
 
 ## 📸 Screenshots
 
-> *Screenshots coming soon...*
+| ![Workflow Builder](assets/workflow-automation.png) |
+| :---: |
+| *Workflow Automation & File Routing Dashboard* |
 
-|<img src="https://via.placeholder.com/600x400.png?text=Dashboard" width="400"> | <img src="https://via.placeholder.com/600x400.png?text=Workflow+Builder" width="400"> |
-|:---:|:---:|
-| *Main Dashboard & Analytics* | *Custom Workflow Automation* |
+| ![Rules Engine](assets/rules-engine.png) | ![Smart Duplicates](assets/smart-duplicates.png) |
+| :---: | :---: |
+| *No-code Rules Engine Setup* | *Smart Duplicates Detection and Cleanup* |
 
 ---
 
