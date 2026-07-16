@@ -150,14 +150,11 @@ Nudgefile follows a standard `git-flow` methodology to ensure stable releases.
 
 ---
 
-## 📦 Auto Updates
+## 📦 Updates
 
-Nudgefile utilizes `electron-updater` tied to GitHub Releases for a seamless update experience.
+Nudgefile updates are managed directly through the **Microsoft Store**. 
 
-- When a new tag (e.g., `v1.0.1`) is pushed to `main`, the **GitHub Actions** pipeline automatically triggers.
-- The pipeline builds the Windows `.exe` installers.
-- Assets are published to the GitHub Releases page.
-- Existing installations automatically detect the new release, download the patch in the background, and prompt the user to restart.
+When updates are published, Windows automatically downloads and installs them in the background, ensuring you are always running the latest version with the latest features and security improvements.
 
 ---
 
